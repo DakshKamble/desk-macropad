@@ -3108,6 +3108,16 @@
 		)
 		(uuid "aeaf7255-2793-462c-abfc-b16ea542ec86")
 	)
+	(text "12-24 Volts\n"
+		(exclude_from_sim no)
+		(at 185.166 103.632 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c94fe368-020a-48a7-b5cc-fe77c907ad5a")
+	)
 	(junction
 		(at 147.32 35.56)
 		(diameter 0)
@@ -6031,7 +6041,7 @@
 				)
 			)
 		)
-		(property "Value" "SYS_4V4"
+		(property "Value" "VBUS"
 			(at 179.07 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6675,7 +6685,7 @@
 				)
 			)
 		)
-		(property "Value" "SYS_5V"
+		(property "Value" "VBUS"
 			(at 144.018 68.326 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7682,7 +7692,7 @@
 				)
 			)
 		)
-		(property "Value" "SYS_5V"
+		(property "Value" "VBUS"
 			(at 137.414 42.926 90)
 			(show_name no)
 			(do_not_autoplace no)
