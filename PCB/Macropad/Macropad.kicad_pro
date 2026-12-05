@@ -482,7 +482,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "same_local_global_power": "warning",
@@ -674,7 +674,28 @@
       "dashed_lines_gap_length_ratio": 3.0,
       "default_line_thickness": 6.0,
       "default_text_size": 50.0,
-      "field_names": [],
+      "field_names": [
+        {
+          "name": "Manifacturer",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "MPN",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "Cost",
+          "url": false,
+          "visible": false
+        },
+        {
+          "name": "Online Link",
+          "url": false,
+          "visible": false
+        }
+      ],
       "hop_over_size_choice": 0,
       "intersheets_ref_own_page": false,
       "intersheets_ref_prefix": "",
@@ -713,7 +734,7 @@
         "uuid": "269d9c85-c0f3-4f26-9fbf-0d0dac0d957e"
       }
     ],
-    "used_designators": "#PWR1-16,#PWR20-40,C1-5,C7-13,CIN1,COUT1,D1-17,IC1,J1-4,J8-10,L1-3,Q1,R1-3,R10-17,RProg1-2,S1-16,SW1-2,U1-5,U7-9",
+    "used_designators": "#PWR1-16,#PWR20-42,C1-5,C7-13,CIN1,COUT1,D1-25,IC1,J1-4,J8-10,L1-3,Q1,R1-3,R10-17,RProg1-2,S1-16,SW1-2,U1-5,U7-9",
     "variants": []
   },
   "sheets": [
