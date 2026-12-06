@@ -7510,8 +7510,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
@@ -7522,22 +7521,11 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
 		(uuid "02c5a400-21f5-46a6-9457-abf3ad25aac2")
-	)
-	(label "IO11"
-		(at 133.35 143.51 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "073ef6ee-ceb3-4a46-b867-f990e4c8e9e6")
 	)
 	(label "IO0"
 		(at 55.88 55.88 0)
@@ -7550,42 +7538,11 @@
 		(uuid "07e13a25-63e5-400e-83f9-c73f79dd061d")
 	)
 	(label "IO9"
-		(at 114.3 128.27 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "087c0eb8-811c-4817-9e7a-559e3c02dd4f")
-	)
-	(label "IO14"
-		(at 297.18 36.83 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "091a233d-8da5-42f3-8dd4-f9a8dae547ef")
-	)
-	(label "IO10"
-		(at 121.92 128.27 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "09663395-5acf-49d3-a01f-97846e2d6aa8")
-	)
-	(label "IO9"
 		(at 55.88 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
@@ -7601,13 +7558,24 @@
 		)
 		(uuid "1a884e39-6bf8-48b5-80fc-bd6afcce6cda")
 	)
-	(label "IO38"
-		(at 95.25 76.2 0)
+	(label "IO17"
+		(at 30.48 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(thickness 0.254)
 				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "1da3984d-cd69-4e40-8d28-19b153c561ac")
+	)
+	(label "IO38"
+		(at 95.25 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
@@ -7618,8 +7586,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
@@ -7637,37 +7604,27 @@
 		)
 		(uuid "243fa3bf-e7ce-4f27-b7a5-691028ed100d")
 	)
-	(label "IO47"
-		(at 106.68 128.27 90)
+	(label "IO8"
+		(at 133.35 143.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "3362f19d-4a81-4900-b5bb-7a4736fa2005")
+		(uuid "384bdc3a-4289-4c13-a642-beaa536cc9e2")
 	)
-	(label "IO6"
-		(at 229.87 49.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.1588)
-			)
-			(justify left bottom)
-		)
-		(uuid "36fba5bb-7094-4ba1-8784-6f0417a40e1b")
-	)
-	(label "IO17"
+	(label "IO15"
 		(at 30.48 143.51 0)
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.1588)
+				(thickness 0.254)
+				(bold yes)
 			)
 			(justify left bottom)
 		)
-		(uuid "38ee75b4-dfa1-4c39-857c-a9d0fc887ea1")
+		(uuid "3d98ebad-b15a-40f5-b8d2-ddbc0f3f86fa")
 	)
 	(label "W"
 		(at 63.5 143.51 0)
@@ -7678,16 +7635,6 @@
 			(justify left bottom)
 		)
 		(uuid "3fb0168c-c59f-4c75-b64a-8481fde4bcf1")
-	)
-	(label "IO48"
-		(at 99.06 128.27 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "40085771-e0d8-4741-844c-52b076864bbc")
 	)
 	(label "IO5"
 		(at 55.88 68.58 0)
@@ -7706,22 +7653,11 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
 		(uuid "44187c4c-c716-4167-b964-df5984ac81f8")
-	)
-	(label "IO39"
-		(at 148.59 148.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "441b1913-67a9-4711-b99a-bae83166b3b5")
 	)
 	(label "V"
 		(at 63.5 140.97 0)
@@ -7732,26 +7668,6 @@
 			(justify left bottom)
 		)
 		(uuid "5003b37b-bde2-41e0-b297-e93ac7ca051a")
-	)
-	(label "IO18"
-		(at 30.48 146.05 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5599d7fe-2e35-4e4b-8094-ba45f6be9e40")
-	)
-	(label "IO42"
-		(at 165.1 52.07 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5fbdf244-2526-4d23-989a-5a892cb02a97")
 	)
 	(label "EN"
 		(at 45.72 82.55 0)
@@ -7788,22 +7704,11 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
 		(uuid "79102186-b3f2-44c4-85c8-69cd6e9348bc")
-	)
-	(label "IO5"
-		(at 120.65 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7cd38da9-9070-451c-a8ae-3eb674afb612")
 	)
 	(label "OUT"
 		(at 196.85 52.07 180)
@@ -7815,75 +7720,65 @@
 		)
 		(uuid "7e5bf00f-4d4d-48b9-932f-d21db8a79c97")
 	)
-	(label "IO16"
-		(at 30.48 140.97 0)
+	(label "IO7"
+		(at 30.48 146.05 0)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
 			)
 			(justify left bottom)
 		)
-		(uuid "90bc916c-338a-43a9-a3e8-c7d76a0ac3c8")
-	)
-	(label "IO21"
-		(at 297.18 31.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9226475d-2a82-46e2-838e-93516b262d58")
-	)
-	(label "IO13"
-		(at 133.35 171.45 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a29be6a2-36af-4e1b-84ed-6a0357fffd96")
-	)
-	(label "IO5"
-		(at 297.18 39.37 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a8882d1c-34e4-40e2-b50f-de50b4598c06")
+		(uuid "86f28382-87a7-43e1-ae26-145739b3fce5")
 	)
 	(label "IO4"
-		(at 297.18 34.29 0)
+		(at 229.87 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
 			)
 			(justify left bottom)
 		)
-		(uuid "ad4a860d-0045-4408-b9df-68dca2c5bcae")
+		(uuid "8b8fe1d5-188b-454d-be18-7461952bf8ce")
 	)
-	(label "IO7"
+	(label "IO6"
+		(at 30.48 148.59 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "a5b99949-7859-4e8d-9604-b555320dabbf")
+	)
+	(label "IO18"
 		(at 30.48 135.89 0)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
 			)
 			(justify left bottom)
 		)
-		(uuid "ae3840b3-6271-49e2-9a93-af8cfa5c0585")
+		(uuid "abb28865-840f-4af8-a480-d8646e9d3dad")
 	)
-	(label "IO15"
-		(at 30.48 138.43 0)
+	(label "IO5"
+		(at 57.15 148.59 0)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
 			)
 			(justify left bottom)
 		)
-		(uuid "b6b69dab-99c1-4e29-a641-f0e8ba87e942")
+		(uuid "ae66fb43-eeca-4bda-829b-58eb629002a9")
 	)
 	(label "EN"
 		(at 58.42 50.8 0)
@@ -7900,6 +7795,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
@@ -7927,13 +7823,24 @@
 		)
 		(uuid "bd8f4c9a-23b7-471b-bece-5eea6d1f2ce3")
 	)
-	(label "IO39"
-		(at 95.25 78.74 0)
+	(label "IO16"
+		(at 30.48 140.97 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 				(thickness 0.254)
 				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "c33de9af-dc23-4c38-acf0-cb378a86549e")
+	)
+	(label "IO39"
+		(at 95.25 78.74 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
@@ -7944,8 +7851,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
@@ -7980,8 +7886,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
@@ -7992,6 +7897,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
@@ -8032,31 +7938,12 @@
 		)
 		(uuid "e80fddfa-64c2-41a3-a7b7-0973b05cdaf6")
 	)
-	(label "IO38"
-		(at 121.92 45.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "eac0ab72-065f-46cc-96a5-107703b838e4")
-	)
-	(label "IO4"
-		(at 57.15 148.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f01eab77-153c-43b4-bf72-c4579ede58b0")
-	)
 	(label "IO40"
 		(at 95.25 81.28 0)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
@@ -8089,32 +7976,11 @@
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
+				(thickness 0.1588)
 			)
 			(justify left bottom)
 		)
 		(uuid "f95d5b5b-1995-425d-a48b-c4be361c5483")
-	)
-	(label "IO8"
-		(at 30.48 148.59 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fd6cfb74-2f1d-422e-93ab-09058be852a3")
-	)
-	(label "IO12"
-		(at 133.35 157.48 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "fec9f3a5-e823-4b60-971c-4519873b8ea4")
 	)
 	(global_label "USB_D-"
 		(shape input)
