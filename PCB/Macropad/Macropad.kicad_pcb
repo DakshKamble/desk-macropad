@@ -1306,7 +1306,7 @@
 		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D16"
-			(at 0 -2.835 0)
+			(at 5.46 -0.085 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "803cfb9e-b4e3-48ea-af36-820d67b185b1")
@@ -1745,7 +1745,7 @@
 		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D22"
-			(at 0 -2.81 0)
+			(at -5.34 -0.06 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "72054420-1211-4c08-a170-4f9eb272c02c")
@@ -2184,7 +2184,7 @@
 		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D25"
-			(at 0 -2.86 0)
+			(at -5.34 -0.11 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "4028c45e-9e9f-4cbb-a853-723e41f83ad0")
@@ -4068,7 +4068,7 @@
 			(uuid "97256547-59da-449c-b895-778687cc5561")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0.06 1.03 0)
+			(at 0 1.05 0)
 			(layer "F.Fab")
 			(uuid "ab013dec-66be-47f7-8a2e-61ce5bcc0867")
 			(effects
@@ -4241,7 +4241,7 @@
 		(property "Reference" "S5"
 			(at 0 -9 0)
 			(layer "F.SilkS")
-			(uuid "c871ed1d-af62-45b4-b63a-238d1d67a60a")
+			(uuid "68fb9102-4960-446c-ab99-8848a8732774")
 			(effects
 				(font
 					(size 1 1)
@@ -4252,7 +4252,7 @@
 		(property "Value" "~"
 			(at 0 9 0)
 			(layer "F.Fab")
-			(uuid "0a250194-15e7-4d88-a445-b98e9d4a88d4")
+			(uuid "ddaf4628-38bb-42ec-aa4f-38847454a571")
 			(effects
 				(font
 					(size 1 1)
@@ -4264,7 +4264,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "36d5a6ed-e09d-4952-948d-fa48baada50b")
+			(uuid "1bb9d1d2-caca-44c7-b604-278b1ae3bc19")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4275,7 +4275,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4ae9279c-f7ed-4f3a-a85b-a1c63bdfb228")
+			(uuid "11c1ab48-bb8f-45a1-a3a9-718e7e8b00ff")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6585,7 +6585,7 @@
 		(property "Reference" "S2"
 			(at 0 -9 0)
 			(layer "F.SilkS")
-			(uuid "9ce82639-4023-47ba-8be3-b87fc22c1b60")
+			(uuid "b5f30f49-a687-4d1f-a511-634c135a007f")
 			(effects
 				(font
 					(size 1 1)
@@ -6596,7 +6596,7 @@
 		(property "Value" "~"
 			(at 0 9 0)
 			(layer "F.Fab")
-			(uuid "184c465b-adf8-4ecb-8012-7fda3a929189")
+			(uuid "c4f319a3-50d2-4206-a9a2-9b3c30e9a458")
 			(effects
 				(font
 					(size 1 1)
@@ -6608,7 +6608,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d3c73c37-234f-4b97-aeb3-e950286e7bf7")
+			(uuid "6194a002-5d69-4c8b-9a83-dbd1bd88953c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6619,7 +6619,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f4ca33ae-f301-441c-8f16-27dae5d1dd4b")
+			(uuid "abd1fd07-1ebf-4095-84dc-49bb71abf4ea")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8072,7 +8072,7 @@
 		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D24"
-			(at 0 -2.8475 0)
+			(at -5.34 -0.0975 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "d5ab750e-cb11-4113-ac0f-873cb9fcb7e5")
@@ -8511,10 +8511,10 @@
 		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D14"
-			(at 0 -2.8225 0)
+			(at 5.46 -0.0725 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "50fe7bf0-d2c1-4ac5-9489-e4ecfc1d9835")
+			(uuid "21af4f60-5ef2-4427-b791-ed59205c70eb")
 			(effects
 				(font
 					(size 1 1)
@@ -8526,7 +8526,7 @@
 			(at 0 2.54 180)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "5c0b3055-7131-4bb6-896e-50df7493ad7b")
+			(uuid "b230f6b4-74c2-41ec-8a00-48931535c1fa")
 			(effects
 				(font
 					(size 1 1)
@@ -8539,7 +8539,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "27971b4e-9e31-45f7-9c35-db41a45c7582")
+			(uuid "1c546fd3-5d1a-4faa-a958-657f359698c5")
 			(effects
 				(font
 					(size 1 1)
@@ -8552,7 +8552,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fa173f1f-acc0-4dbc-b2ca-1a5d0aa4079a")
+			(uuid "7573ab78-919b-4b1c-bb49-a690a6894ab2")
 			(effects
 				(font
 					(size 1 1)
@@ -8950,7 +8950,7 @@
 		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D19"
-			(at 0 -2.835 0)
+			(at 5.46 -0.085 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "c317240d-1057-409d-8330-27f4ed051523")
@@ -10667,7 +10667,7 @@
 		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D20"
-			(at 0 -2.81 0)
+			(at -5.29 -0.06 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "6f8acf3c-0a9a-461f-a24f-986f24c4bfad")
@@ -12278,7 +12278,7 @@
 		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D17"
-			(at -0.04 -2.835 0)
+			(at 5.46 -0.085 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "43b01e9d-c550-4e82-9d0c-8576cac3e7fa")
@@ -12720,7 +12720,7 @@
 		(property "Reference" "S1"
 			(at 0 -9 0)
 			(layer "F.SilkS")
-			(uuid "4d4c2b24-29e2-4c7b-8e7b-4c5b9312943a")
+			(uuid "3bd1d030-ff7e-47e8-8d7b-da4d0a2d51fe")
 			(effects
 				(font
 					(size 1 1)
@@ -12731,7 +12731,7 @@
 		(property "Value" "~"
 			(at 0 9 0)
 			(layer "F.Fab")
-			(uuid "2f603cd4-d0fd-4e7e-899f-4b1dd04c88ed")
+			(uuid "382b6686-262b-4048-8981-002a67b41451")
 			(effects
 				(font
 					(size 1 1)
@@ -12743,7 +12743,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8413b2e2-e9de-4a4b-8156-b2512fcb88bd")
+			(uuid "19e70807-5e76-433b-81f1-6be749367484")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12754,7 +12754,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "84730d72-36d5-4c5c-ad8b-df70a39e39eb")
+			(uuid "7bc42cd3-78ad-4e73-af82-0c8ee716a6f9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13889,7 +13889,7 @@
 		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D23"
-			(at 0 -2.81 0)
+			(at -5.34 -0.06 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "5e54ef2b-74f7-453f-bee0-0982b9c11c9f")
@@ -14328,7 +14328,7 @@
 		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D21"
-			(at 0 -2.81 0)
+			(at -5.29 -0.06 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "c72083bb-ea3c-4209-96ac-b340ee43e558")
@@ -15939,7 +15939,7 @@
 		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D18"
-			(at 0 -2.835 0)
+			(at 5.46 -0.085 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "052b54a9-29bf-4805-9268-be57a1c5345a")
@@ -16381,7 +16381,7 @@
 		(property "Reference" "S6"
 			(at 0 -9 0)
 			(layer "F.SilkS")
-			(uuid "80e51cde-2d22-4397-9e74-4c5ee048eb80")
+			(uuid "8ab31f8e-3383-42a5-9e96-202820719300")
 			(effects
 				(font
 					(size 1 1)
@@ -16392,7 +16392,7 @@
 		(property "Value" "~"
 			(at 0 9 0)
 			(layer "F.Fab")
-			(uuid "30c91ca4-c130-45fa-a874-f2214ce96fd3")
+			(uuid "d75bf2d9-3e38-4bfc-8c96-f7c492111caf")
 			(effects
 				(font
 					(size 1 1)
@@ -16404,7 +16404,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4bb55933-24fc-4848-9089-ad95b2494ba0")
+			(uuid "70cfdfb6-6518-48c3-9df8-0a24c085a0cb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16415,7 +16415,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a3db73bc-6ab7-4553-bebc-6116e69261b7")
+			(uuid "2c1547d5-d82e-4919-b8b7-afd2131f22fa")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18722,10 +18722,10 @@
 		(descr "RGB LED with integrated controller (https://www.lcsc.com/datasheet/C5149201.pdf)")
 		(tags "RGB LED NeoPixel Mini addressable")
 		(property "Reference" "D15"
-			(at 0 -2.81 0)
+			(at 5.46 -0.06 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "545f0a97-d4e2-4747-a846-e3ab631bb297")
+			(uuid "ef11d6b2-0606-4826-93d6-5291911b8245")
 			(effects
 				(font
 					(size 1 1)
@@ -18737,7 +18737,7 @@
 			(at 0 2.54 180)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "07793ab8-eb33-4a0a-9804-7459278fb7db")
+			(uuid "ac41f0c3-9d6f-44ab-8e85-73f3a4c8e60e")
 			(effects
 				(font
 					(size 1 1)
@@ -18750,7 +18750,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e10185a9-f571-4b7a-8862-162546652d43")
+			(uuid "e432ce98-f7b4-42c0-9e93-911ecbd8c830")
 			(effects
 				(font
 					(size 1 1)
@@ -18763,7 +18763,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f7d7e2cd-492b-45aa-a237-5b1506a51a5d")
+			(uuid "cfdc082d-c8a4-47d8-96ba-e503db8511f7")
 			(effects
 				(font
 					(size 1 1)
@@ -20333,9 +20333,9 @@
 		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C12"
-			(at 0.01 2.71 180)
+			(at 0.01 2.96 180)
 			(layer "B.SilkS")
-			(uuid "cc034fae-f33c-4ac8-a747-fc6d48d68fb9")
+			(uuid "d3eb82d7-5e66-46cb-897c-15d4d470eb16")
 			(effects
 				(font
 					(size 1 1)
@@ -20347,7 +20347,7 @@
 		(property "Value" "100nf?"
 			(at 0 -1.85 90)
 			(layer "B.Fab")
-			(uuid "f84d5ba5-db4f-455a-b0ad-ffe68ebe90ba")
+			(uuid "47a94422-994c-42d6-87f0-79fc9127f7b3")
 			(effects
 				(font
 					(size 1 1)
@@ -20360,7 +20360,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "5c706f0d-1601-425b-82e3-bb087901c0d6")
+			(uuid "61721f8b-3f66-4f7f-9517-5aa44f357177")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20372,7 +20372,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "d148b4f4-1f88-4ae8-bc76-bb0a81030ed0")
+			(uuid "8d78a5be-7a26-4214-ab22-04bfbed10ab7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21883,333 +21883,6 @@
 			)
 		)
 	)
-	(footprint "ScottoKeebs_Components:Diode_SOD-123"
-		(layer "B.Cu")
-		(uuid "33f3f9f6-6dbd-4be7-8449-3e16e8ca55f2")
-		(at 195.7 82.2125 90)
-		(descr "SOD-123")
-		(tags "SOD-123")
-		(property "Reference" "D1"
-			(at 0 2 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "13382299-3bc9-40fb-b694-f3194b20d7b7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Value" "~"
-			(at 0 -2.1 90)
-			(layer "B.Fab")
-			(uuid "51aca553-3a0a-4ce2-b02a-3bd1901e6a49")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "615e8124-412e-4f3a-856a-1296b24d45ac")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "f8a6ceee-a5f4-4129-bdca-9a18adfac99f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property ki_fp_filters "D*DO?35*")
-		(sheetname "/Macropad/")
-		(sheetfile "Macropad.kicad_sch")
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start 0.25 -0.4)
-			(end -0.35 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "fd814574-d67b-4a91-b9f6-f749485dad83")
-		)
-		(fp_line
-			(start 0.25 0)
-			(end 0.75 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "348a5413-b73a-496f-9e2e-0074f8f878b5")
-		)
-		(fp_line
-			(start -0.35 0)
-			(end -0.35 -0.55)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "1f75d617-2da2-4cc6-93e5-5fca6fc68eea")
-		)
-		(fp_line
-			(start -0.35 0)
-			(end 0.25 0.4)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "af6ab3e7-9970-46c3-8c64-196d790dfc0a")
-		)
-		(fp_line
-			(start -0.35 0)
-			(end -0.35 0.55)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "ecc29154-5ad1-4920-bccd-81492102cc54")
-		)
-		(fp_line
-			(start -0.75 0)
-			(end -0.35 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "c164562f-6d66-4c94-bf4c-2d737652c3bb")
-		)
-		(fp_line
-			(start 0.25 0.4)
-			(end 0.25 -0.4)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "f7edd98f-80ce-47ac-83c3-e478c1303e6f")
-		)
-		(fp_line
-			(start 2.35 -1.15)
-			(end -2.35 -1.15)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "9cc9eaae-be5c-458b-a1de-c55a516c8c2e")
-		)
-		(fp_line
-			(start 2.35 1.15)
-			(end 2.35 -1.15)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "31da2d80-51a9-4005-b357-c3dfb7d288e3")
-		)
-		(fp_line
-			(start -2.35 1.15)
-			(end -2.35 -1.15)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "2ce0c8ba-b677-472e-914d-65f98c940360")
-		)
-		(fp_line
-			(start -2.35 1.15)
-			(end 2.35 1.15)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "dca00809-aa74-44b9-81e6-e54d9735c175")
-		)
-		(fp_line
-			(start 1.4 -0.9)
-			(end -1.4 -0.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "e0753238-cec9-48f2-95b2-fc8a5dea4e9f")
-		)
-		(fp_line
-			(start -1.4 -0.9)
-			(end -1.4 0.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "f08ba57c-088c-4830-b5af-65da85b2314d")
-		)
-		(fp_line
-			(start 0.25 -0.4)
-			(end -0.35 0)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "9ae98bbf-c110-48f5-8bde-2d3e72ffee0c")
-		)
-		(fp_line
-			(start 0.25 0)
-			(end 0.75 0)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "9788f04d-294e-4e0b-9e32-c6b63034b3e6")
-		)
-		(fp_line
-			(start -0.35 0)
-			(end -0.35 -0.55)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "3a8a0f6e-5d8a-495c-a81c-a002a0092972")
-		)
-		(fp_line
-			(start -0.35 0)
-			(end 0.25 0.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "a122aa47-8b51-4cca-a395-a0fbb9de8024")
-		)
-		(fp_line
-			(start -0.35 0)
-			(end -0.35 0.55)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "4e4da0bc-9eac-46f0-899a-9e6c049d14df")
-		)
-		(fp_line
-			(start -0.75 0)
-			(end -0.35 0)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "1d58ec9c-b593-470c-b18f-2849975c3a43")
-		)
-		(fp_line
-			(start 0.25 0.4)
-			(end 0.25 -0.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "47b2c338-e223-4450-a540-00c507f5b839")
-		)
-		(fp_line
-			(start 1.4 0.9)
-			(end 1.4 -0.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "a4cb0192-c7f5-4e65-92d7-5e685c51bcda")
-		)
-		(fp_line
-			(start -1.4 0.9)
-			(end 1.4 0.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "550504dc-1f32-4f78-9723-6728602c297c")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 2 90)
-			(layer "B.Fab")
-			(uuid "e93debbb-de25-4dad-ab44-84832d50a357")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(pad "1" smd roundrect
-			(at -1.65 0 90)
-			(size 0.9 1.2)
-			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net "/Macropad/IO11")
-			(pinfunction "K_1")
-			(pintype "passive")
-			(uuid "6a47b069-c68e-4601-a820-be821bc0b86a")
-		)
-		(pad "2" smd roundrect
-			(at 1.65 0 90)
-			(size 0.9 1.2)
-			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net "Net-(D1-A)")
-			(pinfunction "A_2")
-			(pintype "passive")
-			(uuid "a8b1e385-0bc3-4934-8c33-62cb42be4d4f")
-		)
-		(embedded_fonts no)
-		(model "${SCOTTOKEEBS_KICAD}/3dmodels/ScottoKeebs_Components.3dshapes/Diode_SOD-123.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(footprint "Button_Switch_SMD:SW_SPST_PTS647_Sx50"
 		(layer "B.Cu")
 		(uuid "47a83aa2-6b24-4434-bc18-ee5f7b3abe36")
@@ -22217,7 +21890,7 @@
 		(descr "C&K Components SPST SMD PTS647 Series 4.5mm Tact Switch, 5.0mm Height, see https://www.ckswitches.com/media/2567/pts647.pdf")
 		(tags "SPST Button Switch")
 		(property "Reference" "SW1"
-			(at 4.51 -0.04 180)
+			(at 4.76 -0.04 180)
 			(layer "B.SilkS")
 			(uuid "a9066963-b5d8-4543-a165-f8490eefac0a")
 			(effects
@@ -27213,7 +26886,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor handsolder")
 		(property "Reference" "R14"
-			(at 0 0 180)
+			(at -0.25 -1.75 270)
 			(layer "B.SilkS")
 			(uuid "7b3c33a8-a8f8-464a-8022-0631405cf4de")
 			(effects
@@ -27711,7 +27384,7 @@
 		(descr "TO-92 leads in-line, narrow, oval pads, drill 0.75mm (see NXP sot054_po.pdf)")
 		(tags "to-92 sc-43 sc-43a sot54 PA33 transistor")
 		(property "Reference" "Q1"
-			(at -1.5 2.5 0)
+			(at -1.75 2.75 0)
 			(layer "B.SilkS")
 			(uuid "bac9c39e-9f62-4c1b-9578-66e81dec0227")
 			(effects
@@ -29442,7 +29115,7 @@
 		(property "Reference" "J2"
 			(at 0.01 2.96 180)
 			(layer "B.SilkS")
-			(uuid "df8c5ebd-96a8-4c89-a2cf-0b6c26c2ae29")
+			(uuid "6595a316-710f-442a-9741-ef2fc945ac04")
 			(effects
 				(font
 					(size 1 1)
@@ -29454,7 +29127,7 @@
 		(property "Value" "Conn_01x03"
 			(at 0 -7.46 90)
 			(layer "B.Fab")
-			(uuid "a4699c90-5792-437c-b3a5-2266ada45dfb")
+			(uuid "4e72d54e-5e76-4c5b-a285-e554d35749ad")
 			(effects
 				(font
 					(size 1 1)
@@ -29467,7 +29140,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "0fb094d5-f9ac-4be9-b7d7-0c85f7594edf")
+			(uuid "db57d63c-30a8-4dc2-8195-dca52ae9d636")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29479,7 +29152,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "9901cf7a-ead0-4968-ab6c-a971f03443f0")
+			(uuid "b13a2c3b-c435-4d55-bf1b-1a1a596e5479")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30422,14 +30095,14 @@
 	(footprint "ScottoKeebs_Components:Diode_SOD-123"
 		(layer "B.Cu")
 		(uuid "d332fba1-564e-4918-8c8e-6ae2a389e01a")
-		(at 223 103.5 90)
+		(at 222.5 103.5 90)
 		(descr "SOD-123")
 		(tags "SOD-123")
 		(property "Reference" "D8"
 			(at 0 2 90)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "1c2e73ec-b6eb-4374-9aa7-09cd4cea3757")
+			(uuid "7c024c64-a35e-4c92-afe4-bc838ac9ed56")
 			(effects
 				(font
 					(size 1 1)
@@ -30441,7 +30114,7 @@
 		(property "Value" "~"
 			(at 0 -2.1 90)
 			(layer "B.Fab")
-			(uuid "301238b7-38d2-4f0b-977d-46fef7fd9398")
+			(uuid "7bb1f22c-0270-4b17-a4a8-357c5951c450")
 			(effects
 				(font
 					(size 1 1)
@@ -30455,7 +30128,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "7de07ac5-2025-4292-9908-73e6e74493b4")
+			(uuid "e69764a2-8c88-434d-9793-8d98975a2419")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30468,7 +30141,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "ed7cd3fc-4df6-4749-83bd-f542d171277c")
+			(uuid "c017d25a-eeb1-400a-bb38-4f5f111eb371")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -30753,333 +30426,6 @@
 			)
 		)
 	)
-	(footprint "ScottoKeebs_Components:Diode_SOD-123"
-		(layer "B.Cu")
-		(uuid "d52331ef-c54d-478a-9231-be6579da0a8f")
-		(at 201.7 103.525 90)
-		(descr "SOD-123")
-		(tags "SOD-123")
-		(property "Reference" "D5"
-			(at 0 2 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "daec11d7-8390-4466-a2dd-913e89d2534f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Value" "~"
-			(at 0 -2.1 90)
-			(layer "B.Fab")
-			(uuid "46f47d9e-ac9b-48f5-aa5b-bb0ff1b8c0ed")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "523b9292-7597-4fe8-bb1b-ba490d1282a0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "8d3ae5ed-7c0a-45ea-88eb-4ae4e47be708")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify mirror)
-			)
-		)
-		(property ki_fp_filters "D*DO?35*")
-		(sheetname "/Macropad/")
-		(sheetfile "Macropad.kicad_sch")
-		(attr smd)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
-			(start 0.25 -0.4)
-			(end -0.35 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "0974969f-092d-43dd-853b-5f06c5218c82")
-		)
-		(fp_line
-			(start 0.25 0)
-			(end 0.75 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "47beadf4-e966-4549-a27d-4d08bf2a29eb")
-		)
-		(fp_line
-			(start -0.35 0)
-			(end -0.35 -0.55)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "b8120d0a-fb49-49ff-a1d2-2ce54aac6adc")
-		)
-		(fp_line
-			(start -0.35 0)
-			(end 0.25 0.4)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "7d222edf-d24b-4b0b-8b4d-16b3345b2bbe")
-		)
-		(fp_line
-			(start -0.35 0)
-			(end -0.35 0.55)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "3f943627-a798-44ac-8a09-ec3415e98984")
-		)
-		(fp_line
-			(start -0.75 0)
-			(end -0.35 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "22d9e841-f8c6-47fa-b048-8fa58598fb7c")
-		)
-		(fp_line
-			(start 0.25 0.4)
-			(end 0.25 -0.4)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(layer "B.SilkS")
-			(uuid "4343f012-fd5f-4f7d-9e70-88cc3f8e812f")
-		)
-		(fp_line
-			(start 2.35 -1.15)
-			(end -2.35 -1.15)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "37d07a0b-9758-4bc2-b35a-87e53f950dc5")
-		)
-		(fp_line
-			(start 2.35 1.15)
-			(end 2.35 -1.15)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "b5e9ec1c-fdb9-41f5-83b8-a3d3f91a80a3")
-		)
-		(fp_line
-			(start -2.35 1.15)
-			(end -2.35 -1.15)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "2202aa86-3d25-4d10-ae49-bf75109c80e9")
-		)
-		(fp_line
-			(start -2.35 1.15)
-			(end 2.35 1.15)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "B.CrtYd")
-			(uuid "4456183e-5af2-4217-8a86-7c4466c6e7a8")
-		)
-		(fp_line
-			(start 1.4 -0.9)
-			(end -1.4 -0.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "891fab31-2963-445f-90b7-2f6d078897a3")
-		)
-		(fp_line
-			(start -1.4 -0.9)
-			(end -1.4 0.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "33e62683-c02f-458f-a743-5d70e4867989")
-		)
-		(fp_line
-			(start 0.25 -0.4)
-			(end -0.35 0)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "a3b91b52-7411-4762-9c2c-6ee174e36131")
-		)
-		(fp_line
-			(start 0.25 0)
-			(end 0.75 0)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "7a11ca73-d363-41a3-a2a7-84faab454c3b")
-		)
-		(fp_line
-			(start -0.35 0)
-			(end -0.35 -0.55)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "c7cbe64e-18ee-4791-a308-93be11432ac7")
-		)
-		(fp_line
-			(start -0.35 0)
-			(end 0.25 0.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "dfebdb46-583a-4a06-8f6a-3714a7e45018")
-		)
-		(fp_line
-			(start -0.35 0)
-			(end -0.35 0.55)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "fed2029a-b3e9-4ba8-ab16-081d8b99a36b")
-		)
-		(fp_line
-			(start -0.75 0)
-			(end -0.35 0)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "34138939-f87a-4907-9886-04c0fb8831d7")
-		)
-		(fp_line
-			(start 0.25 0.4)
-			(end 0.25 -0.4)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "78581baa-8f50-485c-a67b-cd9cbed5cf44")
-		)
-		(fp_line
-			(start 1.4 0.9)
-			(end 1.4 -0.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "d6dea6e5-61c9-4ecc-a7d4-4625bda64840")
-		)
-		(fp_line
-			(start -1.4 0.9)
-			(end 1.4 0.9)
-			(stroke
-				(width 0.1)
-				(type solid)
-			)
-			(layer "B.Fab")
-			(uuid "9673d1b2-82e7-49ea-b164-04094e9b0c28")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 2 90)
-			(layer "B.Fab")
-			(uuid "842eeb15-dfaf-4463-ae25-135316a34a4a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(pad "1" smd roundrect
-			(at -1.65 0 90)
-			(size 0.9 1.2)
-			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net "/Macropad/IO12")
-			(pinfunction "K_1")
-			(pintype "passive")
-			(uuid "dd1d7d0d-b73c-40a1-a1c1-975432d531ca")
-		)
-		(pad "2" smd roundrect
-			(at 1.65 0 90)
-			(size 0.9 1.2)
-			(layers "B.Cu" "B.Mask" "B.Paste")
-			(roundrect_rratio 0.25)
-			(net "Net-(D5-A)")
-			(pinfunction "A_2")
-			(pintype "passive")
-			(uuid "a5a83b28-4c86-4004-a82c-49996ef730a8")
-		)
-		(embedded_fonts no)
-		(model "${SCOTTOKEEBS_KICAD}/3dmodels/ScottoKeebs_Components.3dshapes/Diode_SOD-123.step"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-	)
 	(footprint "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 		(layer "B.Cu")
 		(uuid "d99ff022-a37e-4b39-a90a-20fceecf28ef")
@@ -31089,7 +30435,7 @@
 		(property "Reference" "R15"
 			(at 0 2.96 180)
 			(layer "B.SilkS")
-			(uuid "a0191d60-a071-484a-ab0c-16cb6d294190")
+			(uuid "b25d089d-cc0d-4ee4-bcc9-711e62bbb2b8")
 			(effects
 				(font
 					(size 1 1)
@@ -31101,7 +30447,7 @@
 		(property "Value" "10k"
 			(at 0 -1.83 90)
 			(layer "B.Fab")
-			(uuid "82dc1493-7a66-42e7-b970-38ecdb58d017")
+			(uuid "f1ecdf23-293c-4cd8-b364-e785d452e314")
 			(effects
 				(font
 					(size 1 1)
@@ -31114,7 +30460,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "a51256fa-25b7-49b9-8328-43667427419d")
+			(uuid "2f7821b6-3a98-4f21-b1eb-6a44af1abdf1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31126,7 +30472,7 @@
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "e59e1151-df74-4da6-acc4-ad6e87189441")
+			(uuid "69da6183-4033-47a3-8ed1-ca5af44082fb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35433,14 +34779,6 @@
 		(uuid "0be9c977-270f-49fb-8a2d-651a58ba4105")
 	)
 	(segment
-		(start 201.7 99.505)
-		(end 200.41 98.215)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(D5-A)")
-		(uuid "62a41d33-c5cb-4c14-ab8e-b2b748b4b7f2")
-	)
-	(segment
 		(start 97.25 99.48)
 		(end 95.96 98.19)
 		(width 0.25)
@@ -35449,28 +34787,20 @@
 		(uuid "d5d76ceb-68b0-4713-8550-c8f216aa4bc8")
 	)
 	(segment
-		(start 201.7 101.875)
-		(end 201.7 99.505)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(D5-A)")
-		(uuid "ec66234d-2c04-438b-ae2f-e5740d2ebaba")
-	)
-	(segment
-		(start 223 99.73)
-		(end 221.46 98.19)
+		(start 222.5 99.73)
+		(end 220.96 98.19)
 		(width 0.25)
 		(layer "B.Cu")
 		(net "Net-(D8-A)")
-		(uuid "1de00753-0735-46a9-8d0a-6f87f7d24718")
+		(uuid "6040b27e-fc28-4559-b144-0395239cab8e")
 	)
 	(segment
-		(start 223 101.85)
-		(end 223 99.73)
+		(start 222.5 101.85)
+		(end 222.5 99.73)
 		(width 0.25)
 		(layer "B.Cu")
 		(net "Net-(D8-A)")
-		(uuid "af2064b9-5c26-4c46-b76f-ff29f636e77e")
+		(uuid "9cf48bcf-c3a9-4140-ba74-e64d598ecea2")
 	)
 	(segment
 		(start 123.75 122.35)
@@ -35505,28 +34835,12 @@
 		(uuid "bfee3da1-fc18-46b2-a21f-e153f857faaa")
 	)
 	(segment
-		(start 195.7 78.4425)
-		(end 194.41 77.1525)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(D1-A)")
-		(uuid "52804a51-9e54-4775-8af1-55a71ec2ec63")
-	)
-	(segment
 		(start 100.75 78.48)
 		(end 99.46 77.19)
 		(width 0.25)
 		(layer "B.Cu")
 		(net "Net-(D1-A)")
 		(uuid "769f376b-1870-4df3-81b6-6d7fdc168d85")
-	)
-	(segment
-		(start 195.7 80.5625)
-		(end 195.7 78.4425)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "Net-(D1-A)")
-		(uuid "89ad0bd6-c03d-43a9-b654-bb58e5130e31")
 	)
 	(segment
 		(start 100.75 80.6)
