@@ -33200,16 +33200,47 @@
 			)
 		)
 	)
-	(gr_rect
-		(start 75.538 69.49)
-		(end 225.46 135.264)
+	(gr_arc
+		(start 81.431735 135.99)
+		(mid 73.46083 101.99)
+		(end 81.431735 67.99)
 		(stroke
-			(width 0.05)
+			(width 0)
 			(type default)
 		)
-		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "8a18a2e7-2d60-46c1-ab9d-a2b38109d2c0")
+		(uuid "0a218179-1060-49c1-80d0-8507cbf021a5")
+	)
+	(gr_line
+		(start 218.488261 67.99)
+		(end 81.431735 67.99)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "10a4374d-04ff-46f8-a375-4a81c561f816")
+	)
+	(gr_arc
+		(start 218.488261 67.99)
+		(mid 226.459167 101.99)
+		(end 218.488261 135.99)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "80592c7f-6abb-457c-b9fd-64b282bc5251")
+	)
+	(gr_line
+		(start 218.488261 135.99)
+		(end 81.431735 135.99)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "99b45571-4301-445a-b684-c734004fdc27")
 	)
 	(gr_curve
 		(pts
@@ -40113,12 +40144,12 @@
 		(uuid "05973a4c-0ce9-4812-bf53-9d25b345ddba")
 	)
 	(segment
-		(start 205.46 71.99)
-		(end 220.21 71.99)
+		(start 219.71 84.49)
+		(end 219.31 84.89)
 		(width 0.3)
 		(layer "B.Cu")
 		(net "/Macropad/IO47")
-		(uuid "12d9b8e2-69a5-4e46-a682-145380ad4032")
+		(uuid "0cb79294-9782-4530-ba0d-6d53b892a710")
 	)
 	(segment
 		(start 197.21 82.64)
@@ -40129,28 +40160,12 @@
 		(uuid "15795ca1-7275-4e9d-bbb8-7f698e803bd3")
 	)
 	(segment
-		(start 219.31 84.89)
-		(end 217.96 84.89)
-		(width 0.3)
-		(layer "B.Cu")
-		(net "/Macropad/IO47")
-		(uuid "1c91edf0-c2d8-403e-a595-6b06cb518d6e")
-	)
-	(segment
 		(start 203.21 71.99)
 		(end 180.21 71.99)
 		(width 0.3)
 		(layer "B.Cu")
 		(net "/Macropad/IO47")
 		(uuid "1ffdf11e-4e70-4959-8d6d-0d2355285e6a")
-	)
-	(segment
-		(start 220.21 71.99)
-		(end 220.96 72.74)
-		(width 0.3)
-		(layer "B.Cu")
-		(net "/Macropad/IO47")
-		(uuid "2d553b68-c211-469a-bff7-37759f675d31")
 	)
 	(segment
 		(start 122.96 96.74)
@@ -40169,22 +40184,6 @@
 		(uuid "504de17a-5a0c-4493-9efa-ee654c995520")
 	)
 	(segment
-		(start 220.96 83.24)
-		(end 219.31 84.89)
-		(width 0.3)
-		(layer "B.Cu")
-		(net "/Macropad/IO47")
-		(uuid "51d171f2-e901-4634-9771-933d34cacb2d")
-	)
-	(segment
-		(start 220.96 72.74)
-		(end 220.96 83.24)
-		(width 0.3)
-		(layer "B.Cu")
-		(net "/Macropad/IO47")
-		(uuid "594ab5e8-b128-43ca-9419-8421fac0eff4")
-	)
-	(segment
 		(start 145.515 88.64)
 		(end 145.515 96.185)
 		(width 0.3)
@@ -40199,6 +40198,22 @@
 		(layer "B.Cu")
 		(net "/Macropad/IO47")
 		(uuid "647b87f1-916d-49b4-affb-c6fc2c4ba038")
+	)
+	(segment
+		(start 216.96 71.99)
+		(end 219.71 74.74)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "/Macropad/IO47")
+		(uuid "6927dd3d-e839-4d98-be2d-43ccc4cdbb3c")
+	)
+	(segment
+		(start 219.71 74.74)
+		(end 219.71 84.49)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "/Macropad/IO47")
+		(uuid "69e33c6d-29a7-4dc1-b07d-a1c60647715d")
 	)
 	(segment
 		(start 122.21 87.74)
@@ -40233,12 +40248,12 @@
 		(uuid "af30b74a-6093-48ca-8a4f-9d5da021e792")
 	)
 	(segment
-		(start 203.21 71.99)
-		(end 205.46 71.99)
+		(start 219.31 84.89)
+		(end 217.96 84.89)
 		(width 0.3)
 		(layer "B.Cu")
 		(net "/Macropad/IO47")
-		(uuid "bb8c3611-0091-4cf3-97b0-c00e98c37423")
+		(uuid "b526f9ef-6274-4028-9c14-1f49d458c7a7")
 	)
 	(segment
 		(start 194.96 84.89)
@@ -40287,6 +40302,14 @@
 		(layer "B.Cu")
 		(net "/Macropad/IO47")
 		(uuid "e9a8f0d9-880a-4a68-9c97-fd3ad28e315f")
+	)
+	(segment
+		(start 203.21 71.99)
+		(end 216.96 71.99)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "/Macropad/IO47")
+		(uuid "eccb73f3-aa7e-4c5f-b1f4-0733ef28f0fb")
 	)
 	(segment
 		(start 128.335 92.97)
@@ -40667,7 +40690,7 @@
 	(segment
 		(start 125.71 71.99)
 		(end 132.21 78.49)
-		(width 0.2)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "/Macropad/IO41")
 		(uuid "287900df-025d-425c-ba31-d7608fe376a4")
@@ -40675,7 +40698,7 @@
 	(segment
 		(start 132.21 78.49)
 		(end 138.21 78.49)
-		(width 0.2)
+		(width 0.3)
 		(layer "F.Cu")
 		(net "/Macropad/IO41")
 		(uuid "8167b5e3-41c0-4494-81c2-53c1f95c2626")
@@ -40707,7 +40730,7 @@
 	(segment
 		(start 90.46 71.99)
 		(end 125.71 71.99)
-		(width 0.2)
+		(width 0.3)
 		(layer "B.Cu")
 		(net "/Macropad/IO41")
 		(uuid "13565246-7062-4df4-8162-15d0f5f7d5c7")
@@ -40755,7 +40778,7 @@
 	(segment
 		(start 87.46 74.99)
 		(end 90.46 71.99)
-		(width 0.2)
+		(width 0.3)
 		(layer "B.Cu")
 		(net "/Macropad/IO41")
 		(uuid "a7636acd-b522-48da-b884-aeb311fc5c80")
@@ -40771,7 +40794,7 @@
 	(segment
 		(start 141.21 78.5)
 		(end 138.47 78.5)
-		(width 0.2)
+		(width 0.3)
 		(layer "B.Cu")
 		(net "/Macropad/IO41")
 		(uuid "f52107e3-94b3-49fb-840c-d5a3c2a159ef")
@@ -41087,6 +41110,12 @@
 		(layer "B.Cu")
 		(net "Net-(Q1-B)")
 		(uuid "a0d9779d-3b7a-4731-a2ff-400f1850f5d4")
+	)
+	(group ""
+		(uuid "c5a72140-2db4-4ac0-b6ff-2b71b158f79e")
+		(members "0a218179-1060-49c1-80d0-8507cbf021a5" "10a4374d-04ff-46f8-a375-4a81c561f816"
+			"80592c7f-6abb-457c-b9fd-64b282bc5251" "99b45571-4301-445a-b684-c734004fdc27"
+		)
 	)
 	(group ""
 		(uuid "61f6bbd5-0010-4738-94fc-bea6d146d25b")
